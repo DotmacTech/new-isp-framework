@@ -1,0 +1,89 @@
+Fri Aug  1 09:16:58 2025 : Warning: Shared secret for client localhost is short, and likely can be broken by an attacker.
+Fri Aug  1 09:16:58 2025 : Warning: Shared secret for client localhost_ipv6 is short, and likely can be broken by an attacker.
+Fri Aug  1 09:16:58 2025 : Info: Debug state unknown (cap_sys_ptrace capability not set)
+Fri Aug  1 09:16:58 2025 : Info: systemd watchdog is disabled
+Fri Aug  1 09:16:58 2025 : Info: Loaded virtual server <default>
+Fri Aug  1 09:16:58 2025 : Warning: Ignoring "sql" (see raddb/mods-available/README.rst)
+Fri Aug  1 09:16:58 2025 : Warning: Ignoring "ldap" (see raddb/mods-available/README.rst)
+Fri Aug  1 09:16:58 2025 : Info:  # Skipping contents of 'if' as it is always 'false' -- /etc/freeradius/sites-enabled/inner-tunnel:366
+Fri Aug  1 09:16:58 2025 : Info: Loaded virtual server inner-tunnel
+Fri Aug  1 09:16:58 2025 : Info: Loaded virtual server default
+Fri Aug  1 09:16:58 2025 : Info: Ready to process requests
+Fri Aug  1 09:35:12 2025 : Info: Signalled to terminate
+Fri Aug  1 09:35:12 2025 : Info: Exiting normally
+Fri Aug  1 10:42:27 2025 : Warning: Shared secret for client localhost is short, and likely can be broken by an attacker.
+Fri Aug  1 10:42:27 2025 : Warning: Shared secret for client localhost_ipv6 is short, and likely can be broken by an attacker.
+Fri Aug  1 10:42:27 2025 : Info: Debug state unknown (cap_sys_ptrace capability not set)
+Fri Aug  1 10:42:27 2025 : Info: systemd watchdog is disabled
+Fri Aug  1 10:42:27 2025 : Info: Loaded virtual server <default>
+Fri Aug  1 10:42:27 2025 : Warning: Ignoring "sql" (see raddb/mods-available/README.rst)
+Fri Aug  1 10:42:27 2025 : Warning: Ignoring "ldap" (see raddb/mods-available/README.rst)
+Fri Aug  1 10:42:27 2025 : Info:  # Skipping contents of 'if' as it is always 'false' -- /etc/freeradius/sites-enabled/inner-tunnel:366
+Fri Aug  1 10:42:27 2025 : Info: Loaded virtual server inner-tunnel
+Fri Aug  1 10:42:27 2025 : Info: Loaded virtual server default
+Fri Aug  1 10:42:27 2025 : Info: Ready to process requests
+Fri Aug  1 10:45:08 2025 : Info: Signalled to terminate
+Fri Aug  1 10:45:08 2025 : Info: Exiting normally
+Fri Aug  1 10:51:47 2025 : Warning: Shared secret for client localhost is short, and likely can be broken by an attacker.
+Fri Aug  1 10:51:47 2025 : Warning: Shared secret for client localhost_ipv6 is short, and likely can be broken by an attacker.
+Fri Aug  1 10:51:47 2025 : Info: Debug state unknown (cap_sys_ptrace capability not set)
+Fri Aug  1 10:51:47 2025 : Info: systemd watchdog is disabled
+Fri Aug  1 10:51:47 2025 : Info: Loaded virtual server <default>
+Fri Aug  1 10:51:47 2025 : Warning: Ignoring "sql" (see raddb/mods-available/README.rst)
+Fri Aug  1 10:51:47 2025 : Warning: Ignoring "ldap" (see raddb/mods-available/README.rst)
+Fri Aug  1 10:51:47 2025 : Info:  # Skipping contents of 'if' as it is always 'false' -- /etc/freeradius/sites-enabled/inner-tunnel:366
+Fri Aug  1 10:51:47 2025 : Info: Loaded virtual server inner-tunnel
+Fri Aug  1 10:51:47 2025 : Info: Loaded virtual server default
+Fri Aug  1 10:51:48 2025 : Info: Ready to process requests
+Fri Aug  1 10:57:17 2025 : Info: Signalled to terminate
+Fri Aug  1 10:57:17 2025 : Info: Exiting normally
+Fri Aug  1 11:12:31 2025 : Warning: Shared secret for client localhost is short, and likely can be broken by an attacker.
+Fri Aug  1 11:12:31 2025 : Warning: Shared secret for client localhost_ipv6 is short, and likely can be broken by an attacker.
+Fri Aug  1 11:12:31 2025 : Info: Debug state unknown (cap_sys_ptrace capability not set)
+Fri Aug  1 11:12:31 2025 : Info: systemd watchdog is disabled
+Fri Aug  1 11:12:31 2025 : Info: Loaded virtual server <default>
+Fri Aug  1 11:12:31 2025 : Warning: Ignoring "sql" (see raddb/mods-available/README.rst)
+Fri Aug  1 11:12:31 2025 : Warning: Ignoring "ldap" (see raddb/mods-available/README.rst)
+Fri Aug  1 11:12:31 2025 : Info:  # Skipping contents of 'if' as it is always 'false' -- /etc/freeradius/sites-enabled/inner-tunnel:366
+Fri Aug  1 11:12:31 2025 : Info: Loaded virtual server inner-tunnel
+Fri Aug  1 11:12:31 2025 : Info: Loaded virtual server default
+Fri Aug  1 11:12:31 2025 : Info: Ready to process requests
+Fri Aug  1 11:37:13 2025 : Info: Signalled to terminate
+Fri Aug  1 11:37:13 2025 : Info: Exiting normally
+Fri Aug  1 11:37:17 2025 : Warning: Shared secret for client localhost is short, and likely can be broken by an attacker.
+Fri Aug  1 11:37:17 2025 : Warning: Shared secret for client localhost_ipv6 is short, and likely can be broken by an attacker.
+Fri Aug  1 11:37:17 2025 : Info: Debug state unknown (cap_sys_ptrace capability not set)
+Fri Aug  1 11:37:17 2025 : Info: systemd watchdog is disabled
+Fri Aug  1 11:37:17 2025 : Info: Loaded virtual server <default>
+Fri Aug  1 11:37:17 2025 : Warning: Ignoring "sql" (see raddb/mods-available/README.rst)
+Fri Aug  1 11:37:17 2025 : Warning: Ignoring "ldap" (see raddb/mods-available/README.rst)
+Fri Aug  1 11:37:17 2025 : Info:  # Skipping contents of 'if' as it is always 'false' -- /etc/freeradius/sites-enabled/inner-tunnel:366
+Fri Aug  1 11:37:17 2025 : Info: Loaded virtual server inner-tunnel
+Fri Aug  1 11:37:17 2025 : Info: Loaded virtual server default
+Fri Aug  1 11:37:17 2025 : Info: Ready to process requests
+Fri Aug  1 11:41:40 2025 : Info: Signalled to terminate
+Fri Aug  1 11:41:40 2025 : Info: Exiting normally
+Fri Aug  1 11:49:42 2025 : Warning: Shared secret for client localhost is short, and likely can be broken by an attacker.
+Fri Aug  1 11:49:42 2025 : Warning: Shared secret for client localhost_ipv6 is short, and likely can be broken by an attacker.
+Fri Aug  1 11:49:42 2025 : Info: Debug state unknown (cap_sys_ptrace capability not set)
+Fri Aug  1 11:49:42 2025 : Info: systemd watchdog is disabled
+Fri Aug  1 11:49:42 2025 : Info: Loaded virtual server <default>
+Fri Aug  1 11:49:42 2025 : Warning: Ignoring "sql" (see raddb/mods-available/README.rst)
+Fri Aug  1 11:49:42 2025 : Warning: Ignoring "ldap" (see raddb/mods-available/README.rst)
+Fri Aug  1 11:49:42 2025 : Info:  # Skipping contents of 'if' as it is always 'false' -- /etc/freeradius/sites-enabled/inner-tunnel:366
+Fri Aug  1 11:49:42 2025 : Info: Loaded virtual server inner-tunnel
+Fri Aug  1 11:49:42 2025 : Info: Loaded virtual server default
+Fri Aug  1 11:49:42 2025 : Info: Ready to process requests
+Fri Aug  1 11:54:18 2025 : Info: Signalled to terminate
+Fri Aug  1 11:54:18 2025 : Info: Exiting normally
+Fri Aug  1 11:56:47 2025 : Warning: Shared secret for client localhost is short, and likely can be broken by an attacker.
+Fri Aug  1 11:56:47 2025 : Warning: Shared secret for client localhost_ipv6 is short, and likely can be broken by an attacker.
+Fri Aug  1 11:56:47 2025 : Info: Debug state unknown (cap_sys_ptrace capability not set)
+Fri Aug  1 11:56:47 2025 : Info: systemd watchdog is disabled
+Fri Aug  1 11:56:47 2025 : Info: Loaded virtual server <default>
+Fri Aug  1 11:56:47 2025 : Warning: Ignoring "sql" (see raddb/mods-available/README.rst)
+Fri Aug  1 11:56:47 2025 : Warning: Ignoring "ldap" (see raddb/mods-available/README.rst)
+Fri Aug  1 11:56:47 2025 : Info:  # Skipping contents of 'if' as it is always 'false' -- /etc/freeradius/sites-enabled/inner-tunnel:366
+Fri Aug  1 11:56:47 2025 : Info: Loaded virtual server inner-tunnel
+Fri Aug  1 11:56:47 2025 : Info: Loaded virtual server default
+Fri Aug  1 11:56:47 2025 : Info: Ready to process requests

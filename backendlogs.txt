@@ -1,0 +1,29 @@
+INFO:     127.0.0.1:60020 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59534 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56000 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:40168 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55356 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:50434 - "GET / HTTP/1.1" 200 OK
+INFO:     172.18.0.1:50434 - "GET /favicon.ico HTTP/1.1" 500 Internal Server Error
+INFO:     172.18.0.1:38032 - "GET /docs HTTP/1.1" 200 OK
+INFO:     172.18.0.1:38032 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38180 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57902 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54844 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:49446 - "POST /api/v1/auth/token HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:47264 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:33656 - "GET /api/v1 HTTP/1.1" 500 Internal Server Error
+INFO:     172.18.0.1:33656 - "GET /favicon.ico HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:42998 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58962 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.18.0.1:48424 - "GET /docs HTTP/1.1" 200 OK
+INFO:     172.18.0.1:48424 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     160.119.124.4:14485 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50388 - "GET /health HTTP/1.1" 200 OK
+INFO:     160.119.124.4:14485 - "GET /favicon.ico HTTP/1.1" 500 Internal Server Error
+INFO:     160.119.124.4:14492 - "GET /docs HTTP/1.1" 200 OK
+INFO:     160.119.124.4:14498 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59726 - "GET /health HTTP/1.1" 200 OK
+INFO:     160.119.124.4:14517 - "POST /api/v1/auth/token HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:56524 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33138 - "GET /health HTTP/1.1" 200 OK
